@@ -1,6 +1,6 @@
 # Mid-Term Project: Remixing in Communities of Practice
 
-**Project Title:** Inclusive Animatronic Face with Customizable Voice Lines  
+**Project Title -** Inclusive Animatronic Face with Customizable Voice Lines  
 ---
 
 ## Overview
@@ -30,8 +30,8 @@ The original face design, while innovative, was difficult for beginners and lack
 - **Additional Materials**: 3D-printed modular face structure, wires, breadboard, power supply, eco-friendly filament for printing
 
 ### Images:  
-![Supplies](https://example.com/supplies.jpg)  
-![Components](https://example.com/components.jpg)
+![Supplies](./images/midterm/supplies.jpeg) 
+![Components](./images/midterm/components.jpeg)
 
 ---
 
@@ -41,31 +41,33 @@ The original face design, while innovative, was difficult for beginners and lack
 
 2. I assembled the animatronic eyes by attaching the servos to the eye sockets and connecting them to the Arduino.
 
-![Progress Photo](https://example.com/supplies.jpg) 
+![Progress Photo](./images/midterm/progress1.jpeg) 
 
 3. I wired the PIR sensor to detect motion and trigger the servos for eye movement.
 
 4. I redesigned the face structure to be modular. I 3D-printed smaller, easy-to-assemble parts, making the project accessible to those with limited technical experience or fewer fabrication resources.
 
-![Progress Photo](https://example.com/supplies.jpg) 
+![Progress Photo](./images/midterm/progress2.jpeg) 
 
 5. Add an ultrasonic distance sensor to trigger different voice lines depending on how close someone is to the face. This makes the system more interactive and adaptable for use in educational or artistic contexts, where it could represent different cultural stories or experiences.
 
 6. Upload the Arduino code to manage the motion detection, eye movement, and voice lines based on proximity.
 
+![Progress Photo](./images/midterm/progress3.jpeg) 
+
 ---
 
 ## Video Demonstration
 
-[Watch the video demonstration here](https://example.com/project-video)
+[Watch the video demonstration here](https://www.youtube.com/watch?v=H712Cc5Ca94)
 
 ---
 
 ## Final Project Images
 
-1. ![Full View](https://example.com/full-view.jpg)  
-2. ![Detail View](https://example.com/detail-view.jpg)  
-3. ![Alternate View](https://example.com/alternate-view.jpg)
+1. ![Full View](./images/midterm/final-image-1.jpeg)  
+2. ![Detail View](./images/midterm/final-image-2.jpeg)  
+3. ![Alternate View](./images/midterm/final-image-3.jpeg)
 
 ---
 
@@ -75,6 +77,6 @@ The Arduino code for this project is available [here](https://github.com/janedoe
 
 ---
 
-## Design Justification (200 words max)
+## Design Justification 
 
 The original animatronic face design was visually impressive but inaccessible to beginners and makers with limited resources. By revising the face structure to be modular and 3D-printed with eco-friendly materials, I made the project easier to build and more environmentally responsible. This revision also democratizes the project, making it available to a broader audience, including those from underrepresented communities in tech. I further customized the voice line system by integrating an ultrasonic sensor to trigger different sounds based on proximity. This allows the project to adapt to different cultural contexts, where it can reflect diverse narratives or be used in educational settings to highlight the voices of marginalized communities. These revisions are intended to make the project both more accessible and culturally meaningful.
