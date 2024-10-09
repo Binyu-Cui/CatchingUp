@@ -6,7 +6,7 @@
 ## Overview
 
 ### Original Project:  
-[Face With Animatronic Eyes, Motion Detection, and Voice Lines](https://www.instructables.com/Face-With-Animatronic-Eyes-Motion-Detection-and-Vo/)
+[Face With Animatronic Eyes, Motion Detection, and Voice](https://www.instructables.com/Face-With-Animatronic-Eyes-Motion-Detection-and-Vo/)
 
 ### Project Description:  
 The original project features an animatronic face with moving eyes that react to motion detected by a PIR sensor, along with pre-programmed voice lines triggered by movement. The project is powered by an Arduino Nano and includes two servos for eye movement (output) and a PIR sensor for motion detection (input). It is designed to simulate lifelike interactions, responding to nearby motion with eye movement and sound.
