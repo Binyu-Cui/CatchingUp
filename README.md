@@ -1,8 +1,10 @@
-# my-pcomp-blog
+## Mackenzie's Physical Computing Blog
 
-Documentation of my weekly work on Advanced Physical Computing and Tangible Media Unit
+This blog contains all documentation of my weekly work, mid-term and final project on Advanced Physical Computing and Tangible Media Unit.
 
-### Introduction 
+Click the links below to read through. 
+
+---
 
 [Week 1](week1.md)
 
