@@ -1,6 +1,6 @@
 ## Mackenzie's Physical Computing Blog
 
-This blog contains all documentation of my weekly work, mid-term and final project on Advanced Physical Computing and Tangible Media Unit.
+This blog contains all documentation of my weekly work, mid-term and final project on the Advanced Physical Computing and Tangible Media Unit.
 
 Click the links below to read through. 
 
