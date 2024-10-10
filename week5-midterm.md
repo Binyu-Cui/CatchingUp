@@ -73,7 +73,7 @@ The original face design, while innovative, was difficult for beginners and lack
 
 ## Arduino Code
 
-The Arduino code for this project is available [here](https://github.com/janedoe/animatronic-eyes-remix).
+The Arduino code for this project is available [here](/arduino-code/midterm/).
 
 ---
 
