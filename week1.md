@@ -25,11 +25,7 @@ In the labs this week, we completed several foundational activities to familiari
 
   **Button control demonstration**  
   [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/32945f55-3e68-4078-a735-4acf67495397)
-
-
-
-
-
+  
 
   [Arduino Code](./arduino-code/labs/blink/)
 
