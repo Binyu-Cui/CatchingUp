@@ -10,7 +10,7 @@ In the labs this week, we completed several foundational activities to familiari
   ![LED Circuit](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/aa522c98-fc85-4afd-a353-70af20591cff)
 
 
-  [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/7d5df0a9-9a79-4f83-b387-6251f386d479)
+  [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/7b996916-3df2-438b-a205-9242683d4aea)
 
 
   [Arduino Code](./arduino-code/labs/blink/)
@@ -24,7 +24,11 @@ In the labs this week, we completed several foundational activities to familiari
   ![Button and LED Setup](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/f1f3de63-0bd5-486e-80bb-7c3886c4986b)
 
   **Button control demonstration**  
-  [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/50848032-a330-4e61-ae36-969216840401)
+  [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/32945f55-3e68-4078-a735-4acf67495397)
+
+
+
+
 
 
   [Arduino Code](./arduino-code/labs/blink/)
