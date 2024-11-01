@@ -2,29 +2,42 @@
 
 ### Labs
 
-In the labs this week, we completed several foundational activities to familiarise ourselves with Arduino and basic electronics:
+  In the labs this week, we completed several foundational activities to familiarise ourselves with Arduino and basic electronics:
 
-- **Lab 1:** **LED Blink**  
+- **Lab 1:** **Soldering Practice**  
   First up was the classic LED blink project. I set up my circuit on a breadboard, and when I uploaded my first sketch - seeing the LED light up and blink according to my code was so rewarding! It felt like magic, and I couldn't help but smile at my tiny victory.
+  
+![f4b96c8795539e8238f3b801d96ae1d3](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/18408d5a-a5fd-4e54-8bbd-08d7cdbaee22)
 
-  ![LED Circuit](./images/lab-1-blink.jpg)
+  Level 1:
+Cut 3 bits of separate wire (around 3 - 5cm long), and solder them to themselves so they make a loop - make it nice and strong.
 
-  [Watch Video](link_to_video_1)
+![IMG_1968](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a7031a41-4b11-4816-a968-245ebc6d1db0)
 
-  [Arduino Code](./arduino-code/labs/blink/)
+
+  Level 2:
+
 
 ---
 
-- **Lab 2:** **Button and LED**  
+- **Lab 2:** **DIY Bend Sensor**  
   Next, we moved on to connecting a button to control the LED. This was where things started to feel a bit more interactive. I remember the thrill of pressing the button and seeing the LED respond. It was such a simple action, but it made me realize how intuitive interaction design can be. This project made me excited about the possibilities of creating more engaging experiences in the future!
 
-  **Wiring the button and LED**  
-  ![Button and LED Setup](./images/lab-2-button-led.jpg)
+  **Wiring the button and LED**
+  
+  ![7e474a69581b358b43152b2cfad75820](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/8f938a8d-a080-455d-8794-6e926a26b37e)
 
-  **Button control demonstration**  
-  [Watch Video](link_to_video_2)
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  **Button control demonstration**
+  
+  ![IMG_1954](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/726a6cd6-52c3-4c19-b4a7-a5174af63608)
+
+
+  **Button control demonstration**
+
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/ca2d1582-8070-4c07-93b7-1ce721844ff5
+
+
 
 ---
 
