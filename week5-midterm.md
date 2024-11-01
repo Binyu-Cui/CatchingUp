@@ -1,5 +1,3 @@
-
-https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/655337b8-3e6f-464b-b14f-a39516fd88b0
 # Mid-Term Project: Remixing in Communities of Practice
 
 **Project Title -** Sensor Grass Capturing Movements  
