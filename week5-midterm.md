@@ -1,18 +1,22 @@
+
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/655337b8-3e6f-464b-b14f-a39516fd88b0
 # Mid-Term Project: Remixing in Communities of Practice
 
-**Project Title -** Inclusive Animatronic Face with Customizable Voice Lines  
+**Project Title -** Sensor Grass Capturing Movements  
 ---
 
 ## Overview
 
 ### Original Project:  
-[Face With Animatronic Eyes, Motion Detection, and Voice](https://www.instructables.com/Face-With-Animatronic-Eyes-Motion-Detection-and-Vo/)
+[Anemone Sensor (Silicone Circuit)](https://www.instructables.com/Anenome-Sensor-Silicone-Circuit/)
 
 ### Project Description:  
-The original project features an animatronic face with moving eyes that react to motion detected by a PIR sensor, along with pre-programmed voice lines triggered by movement. The project is powered by an Arduino Nano and includes two servos for eye movement (output) and a PIR sensor for motion detection (input). It is designed to simulate lifelike interactions, responding to nearby motion with eye movement and sound.
+The original project involved mixing conductive and non-conductivelengths together so that when the hairs are brushed past, it makes a connection. The idea would be to make a version that could maybe be used in air or water to detect the passing of a mammal or fish. You could also just make funky rubber noodles sensors as wearable bracelets or parts of costumes.
 
 ---
 ## Revision Overview
+
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/fa044717-e853-4f32-9489-2c08ef750bfc
 
 ### Element Chosen for Revision:  
 I chose to revise the form factor of the animatronic face and diversify the voice line triggers based on distance detection.
