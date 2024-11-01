@@ -4,25 +4,31 @@
 
 In the labs this week, we completed several foundational activities to familiarise ourselves with Arduino and basic electronics:
 
-- **Lab 1:** **LED Blink**  
-  First up was the classic LED blink project. I set up my circuit on a breadboard, and when I uploaded my first sketch - seeing the LED light up and blink according to my code was so rewarding! It felt like magic, and I couldn't help but smile at my tiny victory.
+- **Lab 1:** **The Arduino Project Book#1: LOVE-O-METER**  
+  This is a super interesting project based on a Temperature Sensor. However, I didn't follow the book's instructions to decorate the circuit. When I actually built it, the temperature sensitivity was so low that I had to hold the sensor with my hand to make the LEDs light up.
 
-  ![LED Circuit](./images/lab-1-blink.jpg)
+  
 
-  [Watch Video](link_to_video_1)
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a1af4117-00bc-4c7f-b7be-56bafdf3dae7
 
   [Arduino Code](./arduino-code/labs/blink/)
 
 ---
 
-- **Lab 2:** **Button and LED**  
-  Next, we moved on to connecting a button to control the LED. This was where things started to feel a bit more interactive. I remember the thrill of pressing the button and seeing the LED respond. It was such a simple action, but it made me realize how intuitive interaction design can be. This project made me excited about the possibilities of creating more engaging experiences in the future!
+- **Lab 2:** **Explore Adafruit LED Neopixel strip**  
+  We explored LED light strips through group discussions during class. We experimented with different colors, time delays, and lighting sequences. It's hard to imagine how stunning it would be to control a large number of LEDs in a precise and orderly manner.
+  
+![IMG_1918](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/055ced93-e244-46e3-8af1-eabe6815f9bc)
 
-  **Wiring the button and LED**  
-  ![Button and LED Setup](./images/lab-2-button-led.jpg)
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0a0afeef-9aab-46f2-86dc-8b044e650084
 
-  **Button control demonstration**  
-  [Watch Video](link_to_video_2)
+  **Variant 1**  
+  
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a29f3041-c973-4bf8-a28c-0acebcc7bf3d
+
+  **Variant 2**  
+
+https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/e93df80e-e8d3-4703-b7e3-744c86fd59f4
 
   [Arduino Code](./arduino-code/labs/blink/)
 
