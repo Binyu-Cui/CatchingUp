@@ -40,10 +40,17 @@ In the labs this week, we completed several foundational activities to familiari
 
   By changing the delay times, I can create different blinking rhythms for the LEDs. They can blink one after the other, at the same time, or in a relay pattern. Adding more LEDs lets I make cool designs.
 
+  [Arduino Code](arduino-code/labs/blink/LED-exploration-1)
+
   **Level 2: Advanced LED Control**  
 
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0aadf9d3-37cf-41c9-bf6c-e9dd40dda071
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  [Arduino Code](arduino-code/labs/blink/LED-exploration-2)
 
+  **Level 3: RGB LED** 
+
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a100ad17-491e-48a0-9c17-43ca1dee5699
+
+  [Arduino Code](arduino-code/labs/blink/LED-RGB-3)
 ---
