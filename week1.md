@@ -34,11 +34,15 @@ In the labs this week, we completed several foundational activities to familiari
 - **Playing-with-leds:** **LED Exploration**  
   We experimented with a potentiometer to control the brightness of an LED. This was my favorite part because it visually demonstrated how analog signals can affect outputs, giving me a deeper appreciation for responsive design. Adjusting the potentiometer felt satisfying, as I could directly manipulate the light intensity. It emphasized how small changes in input can have significant impacts on the output, which is a crucial concept in design.
 
-  **Potentiometer connected to the LED**  
-  ![Potentiometer Circuit](./images/lab-3-potentiometer.jpeg)
+  **Level 1: Dual LED Control**
+  
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/6a52a4d2-e332-4e65-89f2-9c17c476ea4f
 
-  **Brightness control demonstration**  
-  [Watch Video](link_to_video_3)
+  By changing the delay times, I can create different blinking rhythms for the LEDs. They can blink one after the other, at the same time, or in a relay pattern. Adding more LEDs lets I make cool designs.
+
+  **Level 2: Advanced LED Control**  
+
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0aadf9d3-37cf-41c9-bf6c-e9dd40dda071
 
   [Arduino Code](./arduino-code/labs/blink/)
 
