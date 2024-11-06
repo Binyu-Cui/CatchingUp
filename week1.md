@@ -24,10 +24,10 @@ In the labs this week, we completed several foundational activities to familiari
   ![Button and LED Setup](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/f1f3de63-0bd5-486e-80bb-7c3886c4986b)
 
   **Button control demonstration**  
-  [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/32945f55-3e68-4078-a735-4acf67495397)
   
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/39e53272-adfb-4083-b9c2-9ce6ccef8f9b
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  [Arduino Code](./arduino-code/labs/spaceship-interface/)
 
 ---
 
