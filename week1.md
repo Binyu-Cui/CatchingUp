@@ -41,17 +41,19 @@ In the labs this week, we completed several foundational activities to familiari
 
   [Arduino Code](arduino-code/labs/blink/LED-exploration-1)
 
-  **Level 2: Advanced LED Control**
-  I'm really interested in the effect of PWM. This method of changing the LED's brightness opens up more possibilities for lighting and design. 
+  **Level 2: Advanced LED Control** 
 
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0aadf9d3-37cf-41c9-bf6c-e9dd40dda071
+
+  I'm really interested in the effect of PWM. This method of changing the LED's brightness opens up more possibilities for lighting and design.
 
   [Arduino Code](arduino-code/labs/blink/LED-exploration-2)
 
   **Level 3: RGB LED**
-  RGB LEDs add colorful options compared to single-color LEDs. By changing the numbers in the code, I can get the exact color I want.
   
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a100ad17-491e-48a0-9c17-43ca1dee5699
+
+  RGB LEDs add colorful options compared to single-color LEDs. By changing the numbers in the code, I can get the exact color I want.
 
   [Arduino Code](arduino-code/labs/blink/LED-RGB-3)
 ---
