@@ -1,76 +1,34 @@
-#include <Servo.h>
+#include <Adafruit_NeoPixel.h>
+#define PIN 6
+#define NUMPIXELS 5  // Number of LEDs on the strip
 
-const int servo1 = 2;
-const int servo2 = 3;
-const int servo3 = 5;
-const int servo4 = 6;
-const int servo5 = 9;
-
-Servo myservo1;
-Servo myservo2;
-Servo myservo3;
-Servo myservo4;
-Servo myservo5;
+Adafruit_NeoPixel pixels(NUMPIXELS, PIN, NEO_GRB + NEO_KHZ800);
+int currentLED = 0;
 
 void setup() {
-  myservo1.attach(servo1);
-  myservo2.attach(servo2);
-  myservo3.attach(servo3);
-  myservo4.attach(servo4);
-  myservo5.attach(servo5);
-
-  myservo1.write(75);  //right 60 - center 75 - left 90
-  myservo2.write(95);  //down 70 - center 95 - up 110
-  myservo3.write(50);  //close 50 - open 80
-  myservo4.write(80);  //down 110 - center 80 - up 60
-  myservo5.write(90);  //right 70 - center 90 - left 110
-  delay(2000);
+  pixels.begin(); // Initialize NeoPixel library
+  pinMode(2, INPUT_PULLUP); // Button pin
 }
 
 void loop() {
-  // MOVE 1
-  myservo3.write(80);  //close 50 - open 80
-  delay(2000);
-  myservo1.write(90);   //right 60 - center 75 - left 90
-  myservo5.write(110);  //right 70 - center 90 - left 110
-  delay(1000);
-
-  // MOVE 2
-  myservo1.write(60);  //right 60 - center 75 - left 90
-  myservo5.write(70);  //right 70 - center 90 - left 110
-  delay(1000);
-
-  // MOVE 3
-  myservo1.write(90);   //right 60 - center 75 - left 90
-  myservo5.write(110);  //right 70 - center 90 - left 110
-  delay(1000);
-
-  // MOVE 4
-  myservo1.write(60);  //right 60 - center 75 - left 90
-  myservo5.write(70);  //right 70 - center 90 - left 110
-  delay(1000);
-
-  // MOVE 5
-  myservo1.write(75);  //right 60 - center 75 - left 90
-  myservo5.write(90);  //right 70 - center 90 - left 110
-  delay(1000);
-
-  // MOVE 6
-  myservo2.write(70);  //down 70 - center 95 - up 110
-  myservo4.write(110);  //down 110 - center 80 - up 60
-  delay(1000);
-
-  // MOVE 7
-  myservo2.write(110);  //down 70 - center 95 - up 110
-  myservo4.write(60);  //down 110 - center 80 - up 60
-  delay(1000);
-
-  // MOVE 8
-  myservo2.write(95);  //down 70 - center 95 - up 110
-  myservo4.write(80);  //down 110 - center 80 - up 60
-  delay(1000);
-
-  // MOVE 9
-  myservo3.write(50);  //close 50 - open 80
-  delay(2000);
+  if (digitalRead(2) == LOW) {
+    delay(50); // Debounce the button
+    while (digitalRead(2) == LOW); // Wait for button release
+    
+    if (currentLED >= NUMPIXELS) {
+      // If all LEDs are on, turn them all off when button is pressed again
+      for (int i = 0; i < NUMPIXELS; i++) {
+        pixels.setPixelColor(i, pixels.Color(0, 0, 0)); // Turn off LED
+      }
+      pixels.show(); // Update display
+      currentLED = 0; // Reset current LED counter
+    } else {
+      // Light up the current LED
+      pixels.setPixelColor(currentLED, pixels.Color(255, 0, 0)); // Turn on LED
+      pixels.show(); // Update display
+      currentLED++;
+    }
+    
+    delay(1000); // Add delay to avoid multiple button reads
+  }
 }
