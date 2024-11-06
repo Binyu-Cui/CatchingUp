@@ -32,7 +32,6 @@ In the labs this week, we completed several foundational activities to familiari
 ---
 
 - **Playing-with-leds:** **LED Exploration**  
-  We experimented with a potentiometer to control the brightness of an LED. This was my favorite part because it visually demonstrated how analog signals can affect outputs, giving me a deeper appreciation for responsive design. Adjusting the potentiometer felt satisfying, as I could directly manipulate the light intensity. It emphasized how small changes in input can have significant impacts on the output, which is a crucial concept in design.
 
   **Level 1: Dual LED Control**
   
@@ -42,14 +41,16 @@ In the labs this week, we completed several foundational activities to familiari
 
   [Arduino Code](arduino-code/labs/blink/LED-exploration-1)
 
-  **Level 2: Advanced LED Control**  
+  **Level 2: Advanced LED Control**
+  I'm really interested in the effect of PWM. This method of changing the LED's brightness opens up more possibilities for lighting and design. 
 
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0aadf9d3-37cf-41c9-bf6c-e9dd40dda071
 
   [Arduino Code](arduino-code/labs/blink/LED-exploration-2)
 
-  **Level 3: RGB LED** 
-
+  **Level 3: RGB LED**
+  RGB LEDs add colorful options compared to single-color LEDs. By changing the numbers in the code, I can get the exact color I want.
+  
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a100ad17-491e-48a0-9c17-43ca1dee5699
 
   [Arduino Code](arduino-code/labs/blink/LED-RGB-3)
