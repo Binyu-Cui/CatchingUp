@@ -21,7 +21,7 @@ In the labs this week, we completed several foundational activities to familiari
 
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/564422f1-ff4b-470b-a244-3ae2baf24f08
   
-  *See P43 of the Arduino Project Book for the code*
+  *See P70 of the Arduino Project Book for the code*
   
 ---
 
@@ -44,7 +44,7 @@ In the labs this week, we completed several foundational activities to familiari
 
 ---
 
-- **Lab Activity 3:** **Analog Input with Potentiometer**  
+- **Lab Activity 3:** **Use the Potentiometer to dim an LED**  
   We experimented with a potentiometer to control the brightness of an LED. This was my favorite part because it visually demonstrated how analog signals can affect outputs, giving me a deeper appreciation for responsive design. Adjusting the potentiometer felt satisfying, as I could directly manipulate the light intensity. It emphasized how small changes in input can have significant impacts on the output, which is a crucial concept in design.
 
   **Potentiometer connected to the LED**  
