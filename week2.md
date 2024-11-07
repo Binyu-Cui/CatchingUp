@@ -9,28 +9,38 @@ In the labs this week, we completed several foundational activities to familiari
 
   
 
-https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a1af4117-00bc-4c7f-b7be-56bafdf3dae7
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a1af4117-00bc-4c7f-b7be-56bafdf3dae7
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  *See P43 of the Arduino Project Book for the code*
 
+- **Lab 1:** **The Arduino Project Book#2: LIGHT THEREMIN**
+
+   I really enjoy this project, even though my Piezo buzzer doesn't always connect well with the breadboard and needs me to press it down. The combination of the LDR and the Piezo buzzer creates a fun interactive effect. Packaging it up could make a cool instruction. I'm also thinking about separating them and combining with other parts to see if I get different, interesting results.
+
+  
+
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/564422f1-ff4b-470b-a244-3ae2baf24f08
+  
+  *See P43 of the Arduino Project Book for the code*
+  
 ---
 
 - **Lab 2:** **Explore Adafruit LED Neopixel strip**  
   We explored LED light strips through group discussions during class. We experimented with different colors, time delays, and lighting sequences. It's hard to imagine how stunning it would be to control a large number of LEDs in a precise and orderly manner.
   
-![IMG_1918](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/055ced93-e244-46e3-8af1-eabe6815f9bc)
+  ![IMG_1918](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/055ced93-e244-46e3-8af1-eabe6815f9bc)
 
-https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0a0afeef-9aab-46f2-86dc-8b044e650084
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/0a0afeef-9aab-46f2-86dc-8b044e650084
 
   **Variant 1**  
   
-https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a29f3041-c973-4bf8-a28c-0acebcc7bf3d
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a29f3041-c973-4bf8-a28c-0acebcc7bf3d
 
   **Variant 2**  
 
-https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/e93df80e-e8d3-4703-b7e3-744c86fd59f4
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/e93df80e-e8d3-4703-b7e3-744c86fd59f4
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  [Arduino Code](arduino-code/week2/modified-light-strip)
 
 ---
 
