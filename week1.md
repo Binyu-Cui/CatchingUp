@@ -13,7 +13,7 @@ In the labs this week, we completed several foundational activities to familiari
   [Watch Video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/7b996916-3df2-438b-a205-9242683d4aea)
 
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  [Arduino Code](arduino-code/week1/blink)
 
 ---
 
@@ -27,7 +27,7 @@ In the labs this week, we completed several foundational activities to familiari
   
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/39e53272-adfb-4083-b9c2-9ce6ccef8f9b
 
-  [Arduino Code](arduino-code/labs/blink/spaceship-interface)
+  [Arduino Code](arduino-code/week1/spaceship-interface)
 
 ---
 
@@ -39,7 +39,7 @@ In the labs this week, we completed several foundational activities to familiari
 
   By changing the delay times, I can create different blinking rhythms for the LEDs. They can blink one after the other, at the same time, or in a relay pattern. Adding more LEDs lets I make cool designs.
 
-  [Arduino Code](arduino-code/labs/blink/LED-exploration-1)
+  [Arduino Code](arduino-code/week1/LED-exploration-1)
 
   **Level 2: Advanced LED Control** 
 
@@ -47,7 +47,7 @@ In the labs this week, we completed several foundational activities to familiari
 
   I'm really interested in the effect of PWM. This method of changing the LED's brightness opens up more possibilities for lighting and design.
 
-  [Arduino Code](arduino-code/labs/blink/LED-exploration-2)
+  [Arduino Code](arduino-code/week1/LED-exploration-2)
 
   **Level 3: RGB LED**
   
@@ -55,5 +55,5 @@ In the labs this week, we completed several foundational activities to familiari
 
   RGB LEDs add colorful options compared to single-color LEDs. By changing the numbers in the code, I can get the exact color I want.
 
-  [Arduino Code](arduino-code/labs/blink/LED-RGB-3)
+  [Arduino Code](arduino-code/week1/LED-RGB-3)
 ---
