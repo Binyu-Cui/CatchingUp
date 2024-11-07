@@ -47,29 +47,44 @@ In the labs this week, we completed several foundational activities to familiari
 - **Lab Activity 3:** **Use the Potentiometer to dim an LED**  
   We experimented with a potentiometer to control the brightness of an LED. This was my favorite part because it visually demonstrated how analog signals can affect outputs, giving me a deeper appreciation for responsive design. Adjusting the potentiometer felt satisfying, as I could directly manipulate the light intensity. It emphasized how small changes in input can have significant impacts on the output, which is a crucial concept in design.
 
-  **Potentiometer connected to the LED**  
-  ![Potentiometer Circuit](./images/lab-3-potentiometer.jpeg)
-
   **Brightness control demonstration**  
-  [Watch Video](link_to_video_3)
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/221bdd95-24a5-4b5f-9a81-f08e51cc2d10
 
+  [Arduino Code](arduino-code/week2/dimLED)
+
+  I can picture a range of interactive devices coming to life with the help of potentiometers and Neopixels. For example, adjusting the potentiometer to change the brightness and color of Neopixels could create amazing light displays. Or, designing a new product that can decorate different spaces and be adjusted with a potentiometer to match the mood of the setting.
+
+- **Lab Activity 4:** **Series and Parallel Circuits**
+
+  Since using three LEDs in a series circuit didn't show a clear brightness effect, I switched to using a 1kΩ resistor and two LEDs to check the outcome. I noticed that in a series circuit, the second LED is a bit dimmer, but in a parallel circuit, there's no noticeable difference.
+
+  ![E7E669F9-0A92-45E6-9DA8-3BC5912856D1_1_201_a](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/4d0f7d76-10ec-4698-b68e-79eba2b661e5)
+  *Serial*
+  
+  ![IMG_2324](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/30fd0efc-cc5b-49a1-89b7-e4c5e9269cb3)
+  *Parallel*
+
+
+  **How many LEDs can you hook up with a 220k resistor in serial/parallel before running out of voltage?**
+
+  5÷2=2.5 → 2 LEDs / The current is insufficient to work.
+  
 ---
 
 ### Reading & Reflections
 
-This week, my readings profoundly shaped my understanding of material choices and design context in my creative practice. _An Introduction to Discard Studies_ highlighted how the act of discarding materials can perpetuate societal inequalities, prompting me to reflect on how my material selections might affect project accessibility. _Creative Upcycling_ inspired me to consider repurposing old electronics, emphasizing the importance of making technology both accessible and environmentally sustainable. Meanwhile, _The Psychology of Data Visualization_ underscored the impact of design decisions on data perception, which I plan to incorporate into my project visualizations. Collectively, these insights have deepened my awareness of the interconnectedness between materials, social responsibility, and effective design, and I am eager to apply them in my future work.
+Jeffrey Kovac's book "Science, Ethics, and War: A Pacifist’s Perspective" looks at the link between science and war from an ethical view. Kovac talks about what scientists do in wartime, how their research is used, and how they can stay ethical. From a pacifist's view, he stresses that scientists should work for peace and human good. The book makes us think deeply about the role of science and ethics in war. It asks readers to see scientists as not just inventors, but also as protectors of moral values.
 
 ---
 
 ### Peer Support
 
-During our peer support session, we talked about how the first week of the course had gone. We also shared our lab homework - I had struggled with the LED lab, so it was great to get advice from others about what I had done wrong!
+This week, I tried forming a small group for the first time to communicate and help each other. I did my best to clearly express the difficulties and challenges I faced with the reading materials and last week's assignments. Together with my group members, we explored LED strips.
 
 ---
 
 ### Project Development
 
-For my mid-term project, I am considering remixing a simple animatronic face project. This week, I started brainstorming how I could use recycled materials for the face structure. I’m interested in incorporating sensors to create a more interactive experience, and I want to ensure that my design is both functional and sustainable
+I haven't decided on my midterm project yet, but I have started looking into the goals and creative ideas of different original projects to find the one that interests me the most.
 
