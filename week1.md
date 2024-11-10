@@ -57,3 +57,7 @@ In the labs this week, we completed several foundational activities to familiari
 
   [Arduino Code](arduino-code/week1/LED-RGB-3)
 ---
+
+### Reading & Reflections
+
+Environmental pollution is a big problem for everyone, and people like designers, artists, and producers need to care about it in their work. The article "Creative Upcycling: Reconnecting People, Materials and Place Through Making" discusses upcycling, turning waste into valuable items . It emphasizes that upcycling is eco-friendly, sparks creativity, and builds community. By rethinking and using materials around them, people can reduce waste and raise environmental awareness. Upcycling also brings people together by encouraging project collaboration. This article gave me a new perspective on upcycling. Reusing waste materials reduces waste and creates unique items while strengthening community ties. In today’s fast-paced world, upcycling offers a sustainable way to understand and appreciate resources. The video explains how data visualization works by tapping into human cognition and perception. It discusses the importance of designing visuals that are easy to understand and effective in persuading the audience. This topic is very interesting.
