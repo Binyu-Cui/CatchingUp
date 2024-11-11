@@ -2,7 +2,7 @@
 
 ### Labs
 
-  In the labs this week, we completed several foundational activities to familiarise ourselves with Arduino and basic electronics:
+  In the labs this week, We had some practical stuff:
 
 - **Lab 1:** **Preparing Wire**  
   Soldering wires is fun, but it can be tricky to keep the wires steady, and I have to watch out for the high temperatures.
@@ -16,6 +16,8 @@
 
 
   Level 2:
+  
+  I put together a simple circuit with soldered buttons.
 
   https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/4a1a6111-b701-43e1-a56d-88bae06c39b3
   
