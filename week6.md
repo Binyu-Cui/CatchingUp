@@ -4,15 +4,18 @@
 
 In the labs this week, we completed several foundational activities to familiarise ourselves with Arduino and basic electronics:
 
-- **Lab 1:** **LED Blink**  
-  First up was the classic LED blink project. I set up my circuit on a breadboard, and when I uploaded my first sketch - seeing the LED light up and blink according to my code was so rewarding! It felt like magic, and I couldn't help but smile at my tiny victory.
+- **Lab 1:** **Tone Library**  
+  ![image](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/a63edee4-702b-48c6-9ada-36f268d71ae1)
 
-  ![LED Circuit](./images/lab-1-blink.jpg)
+  ![IMG_2375](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/173ac234-67df-468e-98f3-d314d0401629)
 
-  [Watch Video](link_to_video_1)
+  - Simple tone keyboard with buttons
 
-  [Arduino Code](./arduino-code/labs/blink/)
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/cc11e41a-cf9c-4d0a-930f-31599848f51b
 
+  - Photoresistor controlled synth
+
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/f0c07709-dbc2-4ea2-9839-90eaa944c583
 ---
 
 - **Lab 2:** **Button and LED**  
