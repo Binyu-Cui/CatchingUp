@@ -17,6 +17,9 @@
 
   Level 2:
 
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/4a1a6111-b701-43e1-a56d-88bae06c39b3
+  
+  https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/2bb1569e-8948-44bc-8117-b05f9331c2c0
 
 ---
 
@@ -30,20 +33,6 @@
 
   It's really cool to see the data change with this simple sensor after some gluing and soldering.
 
-
-
----
-
-- **Lab Activity 3:** **Analog Input with Potentiometer**  
-  We experimented with a potentiometer to control the brightness of an LED. This was my favorite part because it visually demonstrated how analog signals can affect outputs, giving me a deeper appreciation for responsive design. Adjusting the potentiometer felt satisfying, as I could directly manipulate the light intensity. It emphasized how small changes in input can have significant impacts on the output, which is a crucial concept in design.
-
-  **Potentiometer connected to the LED**  
-  ![Potentiometer Circuit](./images/lab-3-potentiometer.jpeg)
-
-  **Brightness control demonstration**  
-  [Watch Video](link_to_video_3)
-
-  [Arduino Code](./arduino-code/labs/blink/)
 ---
 
 ### Reading & Reflections
