@@ -1,4 +1,4 @@
-## Mackenzie's Physical Computing Blog
+## Binyu's Physical Computing Blog
 
 This blog contains all documentation of my weekly work, mid-term and final project on the Advanced Physical Computing and Tangible Media Unit.
 
