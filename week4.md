@@ -43,4 +43,6 @@ During our peer support session, we shared our initial ideas for the mid-term pr
 
 ### Project Development
 
-For my mid-term project, I am considering remixing a simple animatronic face project. This week, I started brainstorming how I could use recycled materials for the face structure. I’m interested in incorporating sensors to create a more interactive experience, and I want to ensure that my design is both functional and sustainable
+I've decided to further develop the anemone sensor project because I'm particularly interested in the materials and construction methods used by the original creator. Additionally, the project only featured a simple series circuit without incorporating Arduino or any coding, which I believe leaves ample room for expansion.
+
+The primary goal of the anemone sensor is to observe the movement of marine life through the imitation of a sea anemone. However, the original project only lights up an LED as feedback, which seems insufficient. I have already written the code and simulated the circuit in Tinkercad to ensure its feasibility. My version will use an LED Pixel strip to record the number of times marine creatures pass through the anemone.
