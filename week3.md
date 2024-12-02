@@ -37,6 +37,52 @@
 
 ---
 
+- **Lab 3:** **Prototyping an Upcycled Device**
+
+  I’m experimenting with a Soil Moisture Sensor to create a prototype, which is really new and exciting for me. Just the name alone brings to mind 
+  thoughts about plants, nature, and environmental protection.
+
+  Here's a simple concept: when the soil around plants dries out, they are often helpless. I plan to use recyclable materials to mimic plant leaves, 
+  such as cutting the walls of a used paper coffee cup into strips shaped like plant leaves. I'll place a buzzer at the bottom of the cup to create a 
+  "plant" that makes a sound when the Soil Moisture Sensor detects the soil beneath it is dry.
+
+  For this project, I will use: an Arduino board, a Soil Moisture Sensor, a Piezo, a paper cup, some faux soil, and a breadboard.
+
+  ![11](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/94a9215f-5fce-40a7-b0f9-2c3c7ca6b9b4)
+  
+  ![Neat Fyyran-Vihelmo](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/5eea565e-414b-4f1b-aba1-a4986f7225e0)
+
+  ```cpp
+  const int moistureSensorPin = A0; 
+  const int buzzerPin = 9; 
+  int sensorValue = 0;
+
+  void setup() {
+    Serial.begin(9600);
+    pinMode(buzzerPin, OUTPUT);
+  }
+
+  void loop() {
+    sensorValue = analogRead(moistureSensorPin); 
+    Serial.print("Soil Moisture Value: ");
+    Serial.println(sensorValue);
+
+    if(sensorValue < 300) { 
+      digitalWrite(buzzerPin, HIGH); 
+    } else {
+      digitalWrite(buzzerPin, LOW); 
+    }
+
+    delay(1000); 
+  }
+  ```
+
+
+
+
+
+---
+
 ### Reading & Reflections
 
 *Remixing as a Pathway to Computational Thinking* - This article got me thinking about how remixing can improve computational thinking. Remixing lets me build on existing projects and add my own creativity, which helps me understand computational concepts better. It lowers the learning barrier by allowing modifications to existing projects. Remixing also encourages social learning by sharing and learning from others' projects. Overall, remixing seems like a fun and effective way to boost my skills and creativity. In Lev Manovich's article "What Comes After Remix?", he discusses how remixing has evolved beyond just combining existing content to creating new meanings and cultural expressions. This aligns with my thoughts on how remixing not only aids in learning computational thinking but also fosters creativity and cultural exchange. It’s exciting to think about the possibilities remixing can open up, both in technology and culture.
