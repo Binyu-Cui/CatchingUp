@@ -3,7 +3,8 @@
 
 ## Overview
 
-![overview](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/assets/1366/2e434280-e633-402d-92da-255a8aaf8733)
+![overview](https://git.arts.ac.uk/24007733/PComp-Blog-2024/assets/1326/2e6dfff6-7382-4ca1-9981-ae4ccc302965)
+
 
 The specific emotion chosen for our project is fear. CATCHING UP! is a light installation featuring shadow puppets and lantern carousel, depicting people being chased by ghosts. The shadows are in constant motion, with the frequency of their movement and the speed of the ghosts' rotation triggered by distance sensors and pressure sensors, respectively. The color change of the light strip is triggered by a touch sensor.
 
@@ -16,7 +17,7 @@ https://git.arts.ac.uk/24014203/Creative-Making-Notebook/assets/1366/f9a31027-b4
 (Sound ON 🔊🔊)
 [video](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/tree/main/images/final%20work%20video)
 
-[Information Board (Presentation PDF)](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/blob/main/Information%20Board.md) 
+[Information Board (Presentation PDF)](https://git.arts.ac.uk/24007733/PComp-Blog-2024/blob/main/Information%20Board.md)
 
 Comprehensive Guide to the Work Process  [Development process](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/blob/main/Comprehensive%20Guide%20to%20the%20Work%20Process.md)
 
