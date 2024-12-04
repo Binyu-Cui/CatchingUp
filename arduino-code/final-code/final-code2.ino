@@ -1,4 +1,3 @@
-```cpp
 #include <Servo.h>
 
 Servo servo1;
@@ -55,4 +54,4 @@ void loop() {
   servoPos1 = (servoPos1 == 0) ? 180 : 0; 
   servoPos2 = (servoPos2 == 0) ? 180 : 0; 
 }
-```
+
