@@ -15,7 +15,7 @@ https://git.arts.ac.uk/24014203/Creative-Making-Notebook/assets/1366/f9a31027-b4
 
 
 (Sound ON 🔊🔊)
-[video](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/tree/main/images/final%20work%20video)
+[video](https://git.arts.ac.uk/24007733/PComp-Blog-2024/tree/main/images/final-video))
 
 [Information Board (Presentation PDF)](https://git.arts.ac.uk/24007733/PComp-Blog-2024/blob/main/Information%20Board.md)
 
