@@ -90,11 +90,11 @@ Stepper motors control the rotation of the lantern carousel's axle. The stepper 
 #### Schematic  
 ![电路图1](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/assets/1366/da2aed35-3358-4f71-94df-6976b33223a0)
 
- [Arduino Code](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/tree/main/arduino-code/final-code1)
+ [Arduino Code](https://git.arts.ac.uk/24007733/PComp-Blog-2024/blob/main/arduino-code/final-code/final-code1.ino)
 
 ![电路图2](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/assets/1366/d46f43c5-93e3-4ce8-bc28-b689f72ca1f6)
 
-[Arduino Code](https://git.arts.ac.uk/24014203/Creative-Making-Notebook/tree/main/arduino-code/final-code2)
+[Arduino Code](https://git.arts.ac.uk/24007733/PComp-Blog-2024/blob/main/arduino-code/final-code/final-code2.ino)
 
 
 ## Future Development 
